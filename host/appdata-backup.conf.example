@@ -1,0 +1,4 @@
+# /etc/appdata-backup.conf (chmod 600). Wartosci przykladowe.
+PBS_REPOSITORY='backup@pbs!pve-host@10.0.0.50:datastore1'
+PBS_FINGERPRINT='aa:bb:cc:dd:ee:ff:00:11:22:33:44:55:66:77:88:99:aa:bb:cc:dd:ee:ff:00:11:22:33:44:55:66:77:88:99'
+PBS_PASSWORD='sekret-tokenu-pbs'

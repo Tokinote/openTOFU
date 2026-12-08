@@ -1,0 +1,6 @@
+[Unit]
+Description=Backup tank/appdata do PBS
+
+[Service]
+Type=oneshot
+ExecStart=/usr/local/sbin/appdata-backup.sh

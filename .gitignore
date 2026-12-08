@@ -1,0 +1,4 @@
+infra/secrets.auto.tfvars
+infra/.terraform/
+*.tfstate
+*.tfstate.*
